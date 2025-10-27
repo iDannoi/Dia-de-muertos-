@@ -1,0 +1,87 @@
+   
+   /* Aplica un degradado de anaranjado a verde agua a la barra */ 
+      .navbar-degradada {      
+      background: linear-gradient(90deg,#2fa44e, #ededed);       
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2); /* sombra inferior suave */       
+      position: fixed; /* fija la barra */ 
+      top: 0;      
+      width: 100%;      
+      z-index: 1000; /* asegura que quede encima del contenido */ 
+      } 
+   
+      /* Estilo de los enlaces */     
+      .navbar-degradada .nav-link {       
+      color: rgb(0, 0, 0);      
+      font-weight: 600;       
+      transition: color 0.3s ease; /* efecto suave al pasar el cursor */ 
+      } 
+   
+      /* Cambio de color al pasar el cursor */     
+      .navbar-degradada .nav-link:hover {       
+      color: #cc00cc; /* azul fuerte al pasar el mouse */ 
+      } 
+
+      .btn:active {
+   transform: none;
+   transition: none;
+   }
+
+/* Linea del tiempo */
+
+   .main-timeline {
+      position: relative;
+   }
+
+   .main-timeline::after{
+      content: "";
+      position: absolute;
+      width: 6px;
+      background-color: #939597;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -3px;
+   }
+   .timeline {
+      position: relative;
+      background-color: inherit;
+      width: 50%;
+   }
+
+   .timeline::after{
+      content: "";
+      position: absolute;
+      width: 25px;
+      height: 25px;
+      right: -13px;
+      background-color: #939597;
+      border: 5px solid #f5df4d;
+      top: 15px;
+      border-radius: 50%;
+      z-index:1 ;
+   }
+
+   .left .img{
+      padding: 0px 40px 20px 0px;
+      left: 0;
+   }
+
+   .right{
+      padding: 0px 40px 20px 0px;
+      left: 50%;
+   }
+
+   .left::before{
+      content: "";
+      position: relative;
+      top: 18px;
+      z-index: 1;
+      right: 30ox;
+      border: medium solid white;
+      border-width: 10px 0 10px 10px;
+      border-color: transparent transparent transparent white;
+   }
+
+   .right::after {
+      left: -12px;
+   }
